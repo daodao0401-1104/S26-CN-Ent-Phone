@@ -1,4 +1,4 @@
-// index.js - S26 Ultra 内娱追星小手机 (v1.0.1 修复白屏版 · 独立隔离命名空间)
+// index.js - S26 Ultra 内娱追星小手机 (v1.0.2 修复启动报错版 · 独立隔离命名空间)
 (function () {
 'use strict';
 
@@ -289,7 +289,6 @@ let currentPhoneData = emptyPhoneData();
 let currentHistoryIndex = { recentTopics: [] };
 let currentRounds = [];
 let currentKtStore = emptyKtStore();
-    currentBubbleStore = emptyBubbleStore();
 let currentBubbleStore = emptyBubbleStore();
 let currentSeenApps = emptySeenApps();
 let roundCursor = -1; // -1 表示最新轮
@@ -629,6 +628,7 @@ async function performFactoryReset() {
     currentHistoryIndex = { recentTopics: [] };
     currentRounds = [];
     currentKtStore = emptyKtStore();
+    currentBubbleStore = emptyBubbleStore();
     currentSeenApps = emptySeenApps();
     loadedChatKey = currentChatKey;
     roundCursor = -1;
